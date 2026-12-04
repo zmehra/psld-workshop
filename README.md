@@ -81,12 +81,17 @@ cd psld-workshop
 
 ### Set your namespace
 
-The project ships with the namespace `psldworkshop`. If you are using a different namespace, change it in **both** files:
+The project ships with the namespace `psldworkshop`. To use your own, swap it in every file from the repo root (Mac/Linux):
+
+```bash
+grep -rl psldworkshop --exclude-dir=.git . | xargs perl -pi -e 's/psldworkshop/<YOUR_NAMESPACE>/g'
+```
+
+This updates three files (plus this README):
 
 1. `sfdx-project.json`
 2. `config/project-scratch-def.json`
-
-Also update the custom permission reference in `force-app/main/default/permissionsets/Bike_Card_Access.permissionset-meta.xml` (`<namespace>__ViewBikeCard`).
+3. `force-app/main/default/permissionsets/Bike_Card_Access.permissionset-meta.xml` (`<YOUR_NAMESPACE>__ViewBikeCard`)
 
 ---
 
