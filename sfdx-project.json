@@ -1,0 +1,15 @@
+{
+  "packageDirectories": [
+    {
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "path": "force-app",
+      "default": true,
+      "package": "tm-psl-example",
+      "versionDescription": ""
+    }
+  ],
+  "name": "tm-psl-example",
+  "namespace": "psldworkshop",
+  "sourceApiVersion": "66.0"
+}

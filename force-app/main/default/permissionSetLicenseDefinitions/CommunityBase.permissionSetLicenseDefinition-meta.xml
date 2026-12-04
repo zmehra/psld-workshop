@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetLicenseDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <componentAccess>Namespace</componentAccess>
+    <defaultTrialLicenseCount>10</defaultTrialLicenseCount>
+    <defaultTrialLengthInDays>30</defaultTrialLengthInDays>
+    <label>Community Base</label>
+    <userLicenseRestrictions>${communities}</userLicenseRestrictions>
+</PermissionSetLicenseDefinition>

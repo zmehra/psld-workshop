@@ -1,0 +1,11 @@
+{
+  "orgName": "Transactable Marketplace PSL example scratch org",
+  "edition": "Enterprise",
+  "namespace": "psldworkshop",
+  "features": ["PartnerLicensingAndProvisioningPlatform", "EnableSetPasswordInApi"],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    }
+  }
+}

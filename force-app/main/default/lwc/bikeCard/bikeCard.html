@@ -1,0 +1,16 @@
+<!-- https://trailhead.salesforce.com/content/learn/modules/lightning-web-components-basics/push-lightning-web-component-files -->
+<template>
+  <template if:true={canViewBikeCard}>
+    <div>
+      <div>Name: {name}</div>
+      <div>Description: {description}</div>
+      <lightning-badge label={material}></lightning-badge>
+      <lightning-badge label={category}></lightning-badge>
+      <div>Price: {price}</div>
+      <div><img src={pictureUrl} alt={name}/></div>
+    </div>
+  </template>
+  <template if:false={canViewBikeCard}>
+    <h2>User Does Not have Permission to View Bike Card.</h2>
+  </template>
+</template>
